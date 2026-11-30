@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "slug": "2026-11-30",
+      "title": "Week of November 30, 2026",
+      "hook": "Black Friday's first AI tallies showed clicks from AI tools to retailers doubling and converting 68% better, while orders placed by agents themselves stayed around 1% of purchases or less. Google finished its November core update and, for the first time, pre-announced the next one.",
+      "description": "Adobe, Mastercard, Accertify, and Forter on Black Friday's AI numbers; Walmart opens deals to Muse as Amazon and Meta reportedly talk; the November core update completes and Google pre-announces December's; Shopify turns on ChatGPT agentic checkout by default and ChatGPT Ads adds reach and frequency; AI Mode reads Google Wallet; publishers seek summary judgment against OpenAI; who counted the agentic Black Friday; core-update post-mortems; ChatGPT's five blue links.",
+      "hasSimplified": true,
+      "hasAudio": false,
+      "hasVideo": false,
+      "videoTitle": ""
+    },
+    {
       "slug": "2026-11-23",
       "title": "Week of November 23, 2026",
       "hook": "In the last week before Black Friday, Muse's shopping skill started saying \"Do not search Amazon,\" Andy Jassy asked outside agents for \"a fair exchange of value,\" and Salesforce forecast $75.8 billion of Cyber Week sales influenced by AI. Anthropic priced its IPO at $83, and Microsoft put ads in Bing's AI Overviews.",
