@@ -40,7 +40,7 @@ BANNED = [
 WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
-DATE_RE = re.compile(r"\b(" + "|".join(WEEKDAYS) + r"),? (" + "|".join(MONTHS) + r") (\d{1,2})\b")
+DATE_RE = re.compile(r"\b(" + "|".join(WEEKDAYS) + r"),? (" + "|".join(MONTHS) + r") (\d{1,2})\b(?:,? (\d{4})\b)?")
 QUOTED_RE = re.compile(r'"[^"\n]*"')
 URL_RE = re.compile(r"https?://[^\s)\"<>]+")
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
@@ -101,12 +101,12 @@ def check_text(path: Path, kind: str, slug_date: dt.date, rep: Report) -> None:
             m = re.search(pattern, body, re.IGNORECASE)
             if m:
                 rep.error(f"{name}:{n}: banned phrase '{m.group(0)}': {line.strip()[:110]}")
-        for weekday, month, day in DATE_RE.findall(body):
+        for weekday, month, day, stated_year in DATE_RE.findall(body):
             month_no = MONTHS.index(month) + 1
-            year = slug_date.year
-            if month_no == 12 and slug_date.month == 1:
+            year = int(stated_year) if stated_year else slug_date.year
+            if not stated_year and month_no == 12 and slug_date.month == 1:
                 year -= 1
-            elif month_no == 1 and slug_date.month == 12:
+            elif not stated_year and month_no == 1 and slug_date.month == 12:
                 year += 1
             try:
                 actual = dt.date(year, month_no, int(day)).strftime("%A")
