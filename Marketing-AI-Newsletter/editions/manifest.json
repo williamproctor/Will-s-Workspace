@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "slug": "2026-12-14",
+      "title": "Week of December 14, 2026",
+      "hook": "Google's Nick Fox said AI search is entering a \"second phase\" that is \"more of the monetization transition,\" as Google pilots discovery ads; WPP Media put 2027 generative-search ads at $22.9 billion, and OpenAI offered ChatGPT ad credits. On the feed, SEOs split over why Fortinet lost Google's top spot for its own name.",
+      "description": "Google's discovery-ads pilot, WPP Media's generative-search forecast and OpenAI's ChatGPT ad credits; Amazon's motion to dismiss the FTC's ad-auction suit; the Supreme Court's 9–0 video privacy ruling in Salazar v. Paramount; Search Console's AI data in the API and Google Analytics; the Times' Grok suit, OpenAI's RAG brief and Google's SerpApi complaint; checkout in YouTube ads and Muse in the EU; Fortinet's ranking drop and the GEO study rerun.",
+      "hasSimplified": true,
+      "hasAudio": false,
+      "hasVideo": false,
+      "videoTitle": ""
+    },
+    {
       "slug": "2026-12-07",
       "title": "Week of December 7, 2026",
       "hook": "On Cyber Monday, Adobe counted AI clicks to retailers up 91% and converting 72% better, and Salesforce credited AI and agents with $77.5 billion of Cyber Week sales, while the NYT put orders agents placed through Stripe's Link at about $20 million. Search Console added AI clicks and CTR for the first time.",
