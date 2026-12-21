@@ -15,6 +15,7 @@ Cut detail before cutting receipts: a verbatim quote with a link beats a paraphr
 - Quotes are verbatim, character for character, with the original casing. Attribute the venue and date.
 - Window discipline: the body covers the window. Straddles state the start date plainly. Anything after the window goes in an italic, dated editor's note placed after the item's body or Comment window: `*Editor's note, added at publication on <Month D>: <fact>. [Outlet](url)*` (simplified: `*Editor's note (<Mon D>): ...*`). Use one only when a post-window fact changes how the reader should read the item (a fix, a reversal, a correction), and use at most three per edition.
 - GrowthX competes with AEO/GEO vendors: report their news neutrally.
+- A status page or docket with nothing new proves only that nothing was posted. Write "Google hadn't announced a start," not "it hadn't started": on December 16, 2026, Google's dashboard dated the December core update's start to December 2, two days after our December 14 edition said it hadn't started.
 
 ## Structure (full edition), copied from the previous edition
 1. `# Monday Signal — Week of <Month D, YYYY>`
@@ -36,7 +37,7 @@ Same title; a 3-sentence lede (bold first sentence); each conversation and news 
 - **Straight quotes only** (no curly quotes).
 - **Banned words and phrases** in your own prose (verbatim quotes are exempt): "isn't just", "not just", "here's the", "here is the", "bottom line", "worth noting", "worth watching", "worth it", "the real question", "it's important to", "game-chang", "delve", "testament", "rather than", "crucial", "pivotal", "landscape", "underscore", "highlight", "showcase", "seamless", "notably/notable", "robust", "leverage", "additionally", "moreover", "furthermore", "the catch", "the trap", "is real", "this matters", "key" as an adjective, "it's not X, it's Y".
 - **Banned shapes:** twist or reversal endings (an absolute or round number plus a deflating flip: "Ten tools, and only one works"); declarative kickers that restate ("That's the point."); setup sentences that label what's coming ("The timing made it worse." "Here's what changed:"); drumroll colons ("The reality:"); "X doesn't A — it does B" staging; a definitional colon followed by a triple that renames the concept.
-- Headlines: sentence case, carrying the news on their own (they double as nav labels), no drumroll colons, no clickbait questions.
+- Headlines: sentence case, at most 120 characters, carrying the news on their own (they double as nav labels), no drumroll colons, no clickbait questions.
 - Plain verbs, contractions welcome, specific names, numbers, and dates. Vary sentence length. Semicolons and parentheses are welcome.
 - Weekdays: the QA script checks every "Weekday, Month D" pair against the calendar, so get them right.
 
@@ -48,7 +49,7 @@ Same title; a 3-sentence lede (bold first sentence); each conversation and news 
 ```
 python3 scripts/qa_edition.py <slug> --fix --urls
 ```
-Fix every ERROR. For URL warnings (401/403/429/000), confirm the exact URL appears in a search result or replace it; any 404 must be removed or replaced. Get the word counts under budget.
+Fix every ERROR. For URL warnings (401/403/429/000, or a 404 from a host whose homepage fails too, such as ftc.gov), confirm the exact URL appears in a search result or replace it; a 404 reported as an ERROR must be removed or replaced. Get the word counts under budget.
 
 ## Do not
 - Don't edit `editions/manifest.json`, `site/`, `TEAM-MEMORY.md`, research files, or other editions. Don't run git or the site build.
