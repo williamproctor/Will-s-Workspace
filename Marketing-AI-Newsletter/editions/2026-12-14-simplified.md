@@ -61,7 +61,7 @@ Google said on Dec 10 that UCP-powered checkout in YouTube Ads "is rolling out t
 
 *Unless linked otherwise, small items in this section were surfaced via [Search Engine Roundtable's daily recaps](https://www.seroundtable.com/recap-12-11-2026-42745.html), The Lift Brief and PPC News Feed.*
 
-- **Google's December spam update ran Dec 8–9, and the December core update hadn't started by Sunday.** [SER](https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html) *Editor's note (Dec 14): When we checked on Dec 14, the Search Status Dashboard showed no update to the core update since Nov 24.*
+- **Google's December spam update ran Dec 8–9, and the December core update hadn't started by Sunday.** [SER](https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html) *Editor's note (Dec 14): When we checked on Dec 14, the Search Status Dashboard showed no update to the core update since Nov 24.* *Correction, December 21: This item and the "before the core update" angle were wrong. Google's dashboard said on Dec 16 that the December core update was released on Dec 2, and it finished Dec 18. [Google Search Status Dashboard](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)*
 - **Google expects new Shopping ads in the EEA, Italy included, in January 2027**, though Ginny Marvin said, "We have not announced a date." [SEL](https://searchengineland.com/google-clarifies-how-italys-shopping-ads-suspension-will-impact-pmax-503983)
 - **Asset Studio's in-app notice says it supports images with human faces**, while Google's help page still says they'll be rejected. [SER](https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html)
 

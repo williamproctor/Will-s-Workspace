@@ -18,6 +18,7 @@ import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 EDITIONS = ROOT / "editions"
@@ -156,9 +157,19 @@ def check_urls(paths: list[Path], rep: Report) -> None:
         results = list(pool.map(http_status, urls))
     bad = [(u, c) for u, c in results if not c.startswith(("2", "3"))]
     print(f"URL audit: {len(urls)} unique URLs, {len(bad)} non-2xx/3xx")
+    homepages: dict[str, str] = {}
     for url, code in bad:
         if code in ("404", "410"):
-            rep.error(f"dead link ({code}): {url}")
+            # Some hosts (ftc.gov) answer every scripted request with 404, homepage included.
+            parts = urlsplit(url)
+            home = f"{parts.scheme}://{parts.netloc}/"
+            if home not in homepages:
+                homepages[home] = http_status(home)[1]
+            if homepages[home].startswith(("2", "3")):
+                rep.error(f"dead link ({code}): {url}")
+            else:
+                rep.warn(f"HTTP {code}, and the homepage returns {homepages[home]} too (likely bot-blocking; "
+                         f"confirm the exact URL appears in a search result): {url}")
         else:
             rep.warn(f"HTTP {code} (likely bot-blocking; confirm the exact URL appears in a search result): {url}")
 
