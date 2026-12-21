@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "slug": "2026-12-21",
+      "title": "Week of December 21, 2026",
+      "hook": "OpenAI launched ChatGPT for Marketing, a plugin that connects ChatGPT to nearly 50 marketing tools, and didn't tell Adweek how it sees agencies; Google disclosed its December core update two weeks in and will pay a record $1 billion to the FTC over Gemini features it turned on for kids. On the feed, a Google Cloud post on falling click-throughs came down, and Lily Ray found self-ranking listicles nearly gone from B2B AI Overview links.",
+      "description": "ChatGPT for Marketing; Google's late December core update notice and a January update; the FTC's $1 billion Google settlement and the EU's €1.91 billion TikTok fine; a Google sign-in wall for rank trackers and Google dropping its SerpApi suit; ads in AI Mode and AI Overviews in Brazil and Mexico; Gemini's agent, OpenAI's agent access and Clarity's Muse data; a correction to last week's core update item.",
+      "hasSimplified": true,
+      "hasAudio": false,
+      "hasVideo": false,
+      "videoTitle": ""
+    },
+    {
       "slug": "2026-12-14",
       "title": "Week of December 14, 2026",
       "hook": "Google's Nick Fox said AI search is entering a \"second phase\" that is \"more of the monetization transition,\" as Google pilots discovery ads; WPP Media put 2027 generative-search ads at $22.9 billion, and OpenAI offered ChatGPT ad credits. On the feed, SEOs split over why Fortinet lost Google's top spot for its own name.",
