@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "slug": "2026-12-28",
+      "title": "Week of December 28, 2026",
+      "hook": "Google plans a confidential test of a conversational Sponsored section inside AI Overviews and AI Mode, per a slide deck the WSJ reported, plus credit for ads seen without a click; Amazon let the AI assistant Instinct recommend from its store, and Pennsylvania's AI ad disclosure law took effect. On the feed, unsealed court passages quoted a Meta AI data-science lead: \"We are DOA if we get users to click through at a high rate to some non-monetized surface.\"",
+      "description": "Google's Intentional Discovery test and ads with descriptions in AI Overviews; Amazon and Instinct, Meta's Muse Network and UCP in India; OpenAI's ad policies v1.8 and ChatGPT search ranking; Mastercard's holiday sales and Clarity's Brand Agents; Pennsylvania's AI Deceptive Advertising Act; Google's \"editorial lapse\"; the unsealed Meta passages, Stagwell's Agent Ads and Google's January rule for agents.",
+      "hasSimplified": true,
+      "hasAudio": false,
+      "hasVideo": false,
+      "videoTitle": ""
+    },
+    {
       "slug": "2026-12-21",
       "title": "Week of December 21, 2026",
       "hook": "OpenAI launched ChatGPT for Marketing, a plugin that connects ChatGPT to nearly 50 marketing tools, and didn't tell Adweek how it sees agencies; Google disclosed its December core update two weeks in and will pay a record $1 billion to the FTC over Gemini features it turned on for kids. On the feed, a Google Cloud post on falling click-throughs came down, and Lily Ray found self-ranking listicles nearly gone from B2B AI Overview links.",
